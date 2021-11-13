@@ -8,6 +8,7 @@ Test: `dotnet test`
 
 * `nbgv prepare-release beta`
 * push new `release/v*.*` branch
+  * Also push `main`
 * .NET 6 workflow is triggered
   * This will create a draft release with the version number
 * Update draft release:
